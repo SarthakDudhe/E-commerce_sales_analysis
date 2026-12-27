@@ -1,0 +1,24 @@
+# Raw datasets (download from Kaggle; see 02_data_sources/)
+*.csv
+data/
+datasets/
+
+# Power BI local/binary files
+*.pbix
+*.pbit
+
+# Database dumps and logs
+*.dump
+*.sql.bak
+*.log
+
+# Environment and secrets
+.env
+.env.*
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
